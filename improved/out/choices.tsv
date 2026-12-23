@@ -1,0 +1,7 @@
+choice	options	chosen	why	place in the paper
+Base of the share	all of Form 1; only those asked GPTUSE	all of Form 1	the table prints Form 1 as the base (2,542 people), with rows for those who had heard nothing and for no answer; the other option gives 42.49 percent	topline PDF page 2
+No answer	stays in the base as its own row; leaves the base	stays in the base	the table prints it as two rows of its own; the other option gives 33.93 percent of 2,533 people	topline PDF page 2
+Weight	WEIGHT_W164; WEIGHT_W164_SOCIALMEDIA (the file holds both)	WEIGHT_W164	the readme in the download names it as the weight for all reports; the other weight in the file, WEIGHT_W164_SOCIALMEDIA, is for the questions on social media and gives 33.84 percent, which also passes the match rule, but only 15 of the 22 printed shares agree with it	readme in the download
+Column names	the name in the questionnaire, alone or with _W164	both accepted, exactly one match required	decided before the file was available; the file uses the questionnaire's names with _W164	questionnaire PDF pages 1 to 4
+Match rule	the 4 percent band; the printed rounding and the printed base	the printed rounding and the printed base (34, n = 2,542)	the band (32.6 to 35.4) is wider than the rounding; a result only in the band is put to the project lead	rule of the census project, set before the file was available
+Standard errors	computed; not computed	not computed	the main number is a share; margins are printed and are not the target	methodology PDF page 5

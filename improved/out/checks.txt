@@ -1,0 +1,6 @@
+input: W164_Mar25.zip
+columns: weight=WEIGHT_W164, form=FORM_W164, gpt1=GPT1_W164, gptuse=GPTUSE_W164, gpt2a=GPT2_a_W164, gpt2b=GPT2_b_W164, gpt2c=GPT2_c_W164, emplsit=EMPLSIT_W164, age=F_AGECAT
+main number: 33.82 percent of Form 1 (n = 2542); printed 34 (n = 2542)
+verdict: MATCH
+all printed shares: 22 of 22 agree at the printed rounding
+printed bases: 5 of 5 agree

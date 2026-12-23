@@ -1,0 +1,21 @@
+MADE UP, FOR EXECUTION ONLY: tests of code/share.R
+passed  the script finishes on a .sav file
+passed  the planted share of Form 1 comes back
+passed  the five rows of GPTUSE add up to 100
+passed  the no answer code is kept apart from not asked
+passed  the unweighted share differs from the planted one
+passed  the base is all of Form 1
+passed  the planted shares of Form 2 come back
+passed  the share of workers uses workers only
+passed  a share far from the printed one gives MISS
+passed  the output of a made-up file says so
+passed  the script finishes on a zip, and a share that rounds to the printed one gives MATCH
+passed  a share in the 4 percent band with another rounding gives ASK
+passed  names without the wave's suffix are found
+passed  an unknown weight name stops the script and lists the columns
+passed  the weight can then be named by hand
+passed  a missing side column skips its check and says so
+passed  a missing main column stops the script
+passed  reversed codes stop the script
+passed  a broken route stops the script
+19 of 19 passed
